@@ -102,7 +102,7 @@ Ah, essa é uma boa pergunta :-)
 
 Primeiramente, verifique se o mesmo consta [nesta lista](http://www.anatel.gov.br/Portal/documentos/201268.pdf). Constando na lista, faça a homologação junto ao Sistema Mosaico.
 
-Existe condição personalíssima de comprovação de sua conformidade mediante simples declaração de conformidade para estes rádios, a ser anexada ao processo durante o preenchimento da solicitação no sistema Mosaico. Baixe este [Modelo de Texto](https://c.rf01.co:8443/q/declaracao_conformidade_pre_1982.rtf) para anexar junto à Declaração de Conformidade.
+Existe condição personalíssima de comprovação de sua conformidade mediante simples declaração de conformidade para estes rádios, a ser anexada ao processo durante o preenchimento da solicitação no sistema Mosaico. Baixe este [Modelo de Texto](https://rf3.org:8443/q/declaracao_conformidade_pre_1982.rtf) para anexar junto à Declaração de Conformidade.
 
 ### 18. Meu rádio pré-1982 não tem FCC ID!
 
