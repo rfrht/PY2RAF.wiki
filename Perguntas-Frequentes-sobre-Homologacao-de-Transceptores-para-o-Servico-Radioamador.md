@@ -1,8 +1,8 @@
 # Perguntas Frequentes sobre Homologação de Transceptores para o Serviço Radioamador
 
-Revisão: 12
+Revisão: 13
 
-Data: 06/Dez/2019
+Data: 09/Jun/2020
 
 Por: Rodrigo A. B. Freire (PY2RAF)
 
@@ -80,7 +80,9 @@ Caso não exista estas especificações em seu manual, você precisa pagar a um 
 
 ### 13. Vou comprar um rádio homologado. A homologação vale para mim?
 
-Depende de quem homologou. Se você comprou de algum distribuidor e já veio homologado de loja, a homologação é transferível **mediante apresentação de nota fiscal**. Se você está comprando o rádio que foi homologado para o outro colega radioamador, a homologação é intransferível e você terá que fazer o seu próprio processo.
+Novidade aqui. A LABRE Federal consultou a Anatel sobre a possibilidade de 'herança' da homologação por parte do comprador de um rádio já homologado, e segundo o [Ofício 264/2020/ORCN/SOR-ANATEL](https://sei.anatel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?eEP-wqk1skrd8hSlk5Z3rN4EVg9uLJqrLYJw_9INcO5tGB7DgHYL3JjLe_iLgCEWpHLRcqWJgaf6SM1xEmgkRFN4T3j1WpQzXlrixVmXbfn9u2EsaMtBBXIf0nsiRy9M), **desde que não haja alteração de características técnicas que desvirtue a homologação, não há qualquer impedimento de que um adquirente posterior utilize a homologação originária até o final da vida útil do equipamento** - ou seja, a homologação segue valendo para o comprador, sem a necessidade de uma nova homologação.
+
+Meus cumprimentos à Labre Federal.
 
 ### 14. Meu rádio é da leva pré-1982 e tem isenção. Preciso homologar?
 
