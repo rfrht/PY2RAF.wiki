@@ -14,8 +14,8 @@
 | 145.450 | ➖ | 77 | ✅ | Botucatu | DX / Depende propagação |
 | 145.490 | ➖ | 88.5 | ✅ | Espírito Santo do Pinhal |  DX / Depende Propagação |
 | 146.610 | ➖ | 123 | ✅ | Itapecerica da Serra | Repetidora LABRE SP |
-| 146.630 | ➖ | 77 | ✅ | Falta identificar QTH | |
-| 146.730 | ➖ | 77 | ✅ | São Pedro / Piracicaba| DX / Depende Propagação |
+| 146.630 | ➖ | 77 | ✅ | Piracicaba | CRAPI - Noiva da Colina II |
+| 146.730 | ➖ | 77 | ✅ | São Pedro | CRAPI - Noiva da Colina I |
 | 146.730 | ➖ | 141.3 | ✅ | Mogi das Cruzes | |
 | 146.810 | ➖ | 82.5 | ✅ | Campinas | |
 | 146.890 | ➖ | 79.7 | ✅ | Campos do Jordão | Voltou a analógica |
