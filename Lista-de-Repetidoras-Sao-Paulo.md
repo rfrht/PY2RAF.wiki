@@ -1,6 +1,6 @@
 # Lista de repetidoras acessíveis a partir de São Paulo, Capital.
 
-*Revisado em: 18/Mar/2021*
+*Revisado em: 19/Mar/2021*
 
 | Frequência | Shift | Subtom | Atracável? | QTH | Obs.: |
 | --- | :---: | :---: | :---: | :---: | :---: |
@@ -11,6 +11,7 @@
 | 145.350 | ➖ | 123 | ✅ | Itatinga | DX / Depende Propagação |
 | 145.410 | ➖ | 123 | ✅ | Piedade / Ibiúna | Repetidora Pedra do Lagarto |
 | 145.450 | ➖ | 67 | ✅ | Paraibuna | |
+| 145.450 | ➖ | 77 | ✅ | Botucatu | DX / Depende propagação |
 | 145.490 | ➖ | 88.5 | ✅ | Espírito Santo do Pinhal |  DX / Depende Propagação |
 | 146.610 | ➖ | 123 | ✅ | Itapecerica da Serra | Repetidora LABRE SP |
 | 146.730 | ➖ | 77 | ✅ | São Pedro / Piracicaba| DX / Depende Propagação |
