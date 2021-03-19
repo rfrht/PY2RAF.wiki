@@ -12,6 +12,7 @@
 | 145.450 | ➖ | 67 | ✅ | Paraibuna | |
 | 145.490 | ➖ | 88.5 | ✅ | Espírito Santo do Pinhal |  DX / Depende Propagação |
 | 146.610 | ➖ | 123 | ✅ | Itapecerica da Serra | Repetidora LABRE SP |
+| 146.730 | ➖ | 77 | ✅ | São Pedro / Piracicaba| DX / Depende Propagação |
 | 146.730 | ➖ | 141.3 | ✅ | Mogi das Cruzes | |
 | 146.810 | ➖ | 82.5 | ✅ | Campinas | |
 | 146.890 | ➖ | 79.7 | ✅ | Campos do Jordão | Voltou a analógica |
