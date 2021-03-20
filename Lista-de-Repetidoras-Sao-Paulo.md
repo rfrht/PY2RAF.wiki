@@ -37,3 +37,9 @@
 | 439.650 | ➖ | 🔘 | ❌ | São Paulo | Inoperante |
 | 439.750 | ➖ | 🔘 | ✅ | Itu | Digital |
 | 439.875 | ➖ | 123 | ❌ | Mairiporã | |
+
+73 de PY2RAF.
+
+![](https://rf3.org:8443/q/wink-60m.png)
+
+## [Back to Home](/rfrht/FT-991A/wiki/)
