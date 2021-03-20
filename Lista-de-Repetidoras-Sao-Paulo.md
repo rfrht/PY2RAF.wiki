@@ -40,6 +40,6 @@
 
 73 de PY2RAF.
 
-![](https://rf3.org:8443/q/wink-60m.png)
+![](https://rf3.org:8443/q/wink-rpt.png)
 
 ## [Back to Home](/rfrht/FT-991A/wiki/)
