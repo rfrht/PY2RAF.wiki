@@ -10,6 +10,7 @@
 | 145.310 | ➖ | 103.5 | ✅ | Joanópolis | Depende de propagação |
 | 145.350 | ➖ | 123 | ✅ | Itatinga | DX / Depende Propagação |
 | 145.410 | ➖ | 123 | ✅ | Piedade / Ibiúna | Repetidora Pedra do Lagarto |
+| 145.410 | ➖ | 77 | ✅ | Jacutinga MG | DX / Depende Propagação |
 | 145.450 | ➖ | 67 | ✅ | Paraibuna | |
 | 145.450 | ➖ | 77 | ✅ | Botucatu | DX / Depende propagação |
 | 145.490 | ➖ | 88.5 | ✅ | Espírito Santo do Pinhal | DX / Depende Propagação |
