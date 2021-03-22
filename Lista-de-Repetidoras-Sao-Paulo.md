@@ -32,6 +32,7 @@
 | 147.270 | ➕ | 67 | ✅ | Jaraguá | Teste PY2MF |
 | 147.330 | ➕ | 74.4 | ✅ | Jundiaí | |
 | 439.050 | ➖ | 67 | ✅ | São Paulo | |
+| 439.125 | ➖ | 🔘 | ✅ | Itu | DMR |
 | 439.200 | ➖ | 123 | ✅ | São Paulo | |
 | 439.300 | ➖ | 🔘 | ✅ | Mogi das Cruzes | DMR e C4FM |
 | 439.275 | ➖ | 127.3 | ❌ | Mogi das Cruzes | |
