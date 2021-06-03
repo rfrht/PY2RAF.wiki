@@ -1,6 +1,6 @@
 # Lista de repetidoras acessíveis a partir de São Paulo, Capital.
 
-*Revisado em: 19/Mar/2021*
+*Revisado em: 03/Jun/2021*
 
 | Frequência | Shift | Subtom | Atracável? | QTH | Obs.: |
 | --- | :---: | :---: | :---: | :---: | :---: |
@@ -34,8 +34,10 @@
 | 439.050 | ➖ | 67 | ✅ | São Paulo | |
 | 439.125 | ➖ | 🔘 | ✅ | Itu | DMR |
 | 439.200 | ➖ | 123 | ✅ | São Paulo | |
-| 439.300 | ➖ | 🔘 | ✅ | Mogi das Cruzes | DMR e C4FM |
+| 439.225 | ➖ | 88.5 | ✅ | Salto | |
 | 439.275 | ➖ | 127.3 | ❌ | Mogi das Cruzes | |
+| 439.300 | ➖ | 🔘 | ✅ | Mogi das Cruzes | DMR e C4FM |
+| 439.450 | ➖ | 123 | ✅ | Sorocaba | |
 | 439.650 | ➖ | 🔘 | ❌ | São Paulo | Inoperante |
 | 439.750 | ➖ | 🔘 | ✅ | Itu | Digital |
 | 439.875 | ➖ | 123 | ❌ | Mairiporã | |
