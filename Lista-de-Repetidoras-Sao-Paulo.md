@@ -29,7 +29,7 @@
 | 147.150 | ➕ | 67 | ✅ | São Bernardo do Campo | |
 | 147.150 | ➕ | 88.5 | ✅ | São Manuel | Depende de propagação |
 | 147.210 | ➕ | 🔘 | ❌ | Córrego do Bom Jesus |
-| 147.240 | ➕ | 🔘 | ✅ | Sorocaba | DMR e C4FM |
+| 147.240 | ➕ | 🔘 | ❌ | Sorocaba | C4FM |
 | 147.270 | ➕ | 67 | ✅ | Jaraguá | Teste PY2MF |
 | 147.330 | ➕ | 74.4 | ✅ | Jundiaí | |
 | 439.050 | ➖ | 67 | ✅ | São Paulo | |
