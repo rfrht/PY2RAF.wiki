@@ -32,14 +32,14 @@
 | 147.240 | ➕ | 🔘 | ❌ | Sorocaba | C4FM |
 | 147.270 | ➕ | 67 | ✅ | Jaraguá | Teste PY2MF |
 | 147.330 | ➕ | 74.4 | ✅ | Jundiaí | |
-| 439.050 | ➖ | 67 | ✅ | São Paulo | |
+| 439.050 | ➖ | 67 | ✅ | São Paulo | Repetidora Jaraguá Urbana |
 | 439.125 | ➖ | 🔘 | ✅ | Itu | DMR |
 | 439.200 | ➖ | 123 | ✅ | São Paulo | |
 | 439.225 | ➖ | 88.5 | ✅ | Salto | |
 | 439.275 | ➖ | 127.3 | ❌ | Mogi das Cruzes | |
 | 439.300 | ➖ | 🔘 | ✅ | Mogi das Cruzes | DMR e C4FM |
 | 439.450 | ➖ | 123 | ✅ | Sorocaba | |
-| 439.650 | ➖ | 🔘 | ❌ | São Paulo | Inoperante |
+| 439.650 | ➖ | 🔘 | ✅ | São Paulo | Cantareira / Link com 10m |
 | 439.750 | ➖ | 🔘 | ✅ | Itu | Digital |
 | 439.875 | ➖ | 123 | ❌ | Mairiporã | |
 
