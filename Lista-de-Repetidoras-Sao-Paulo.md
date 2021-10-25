@@ -16,6 +16,7 @@
 | 145.490 | ➖ | 88.5 | ✅ | Espírito Santo do Pinhal | DX / Depende Propagação |
 | 145.490 | ➖ | 100 | ✅ | Mogi das Cruzes |  |
 | 146.610 | ➖ | 123 | ✅ | Itapecerica da Serra | Repetidora LABRE SP |
+| 146.610 | ➖ | 91.5 | ✅ | Apiaí | DX / Depende propagação |
 | 146.630 | ➖ | 77 | ✅ | Piracicaba | CRAPI - Noiva da Colina II |
 | 146.730 | ➖ | 77 | ✅ | São Pedro | CRAPI - Noiva da Colina I |
 | 146.730 | ➖ | 141.3 | ✅ | Mogi das Cruzes | |
