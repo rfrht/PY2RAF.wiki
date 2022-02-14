@@ -2,7 +2,7 @@
 
 This a living and updated version of my original T2FD antenna review that [I wrote in eHam](https://www.eham.net/reviews/view-product?id=12025) stating my impressions of the equipment.
 
-Last updated: Feb 08, 2020
+Last updated: Feb 14, 2022
 
 * * *
 
