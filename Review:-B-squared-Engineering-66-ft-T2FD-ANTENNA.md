@@ -14,31 +14,26 @@ Due to space limitations, I bought the 66 ft version. Terry was kind enough to p
 
 ## IMPRESSIONS
 
-*   My antenna sports a Palomar Engineering 2 kW 16:1 Balun model CB-16-2000, as well a industrial grade resistor. Good and sturdy stuff.
-
-*   Made with stainless steel wiring, not the el cheapo thin wire – proper to withstand strong wind gusts – and I have had a few good ones here in tropical t-storms.
-
-*   Very low visual footprint – almost invisible at the rooftop
-
-*   By using a barefoot 100W Yaesu FT-991A I was able to close FT-8 contacts (check my QRZ logbook, callsign PY2RAF) in every continent – SSB Phone in Japan, Indonesia, Keelings Island, etc.
-
-*   I was able to DX and work _every_ _HF_ _frequency that the radio supports_.
-
+* My antenna sports a Palomar Engineering 2 kW 16:1 Balun model CB-16-2000, as well a industrial grade resistor. Good and sturdy stuff.
+* Made with stainless steel wiring, not the el cheapo thin wire – proper to withstand strong wind gusts – and I have had a few good ones here in tropical t-storms.
+* Very low visual footprint – almost invisible at the rooftop
+* By using a barefoot 100W Yaesu FT-991A I was able to close FT-8 contacts (check my QRZ logbook, callsign PY2RAF) in every continent – SSB Phone in Japan, Indonesia, Keelings Island, etc.
+* I was able to DX and work _every_ _HF_ _frequency that the radio supports_.
 *   While the antenna borrows from a dipole design and theoretically my antenna points toward US, I do also get a lot of Europe contacts as well! So round-the-world coverage, yay
-
-*   While the antenna is not rated for 160m, I was able to score both phone and FT8 in this band
-
+*   While the antenna is not rated for 160m, I was able to score both phone and FT8 in this band - with the catch that they were < 500 mi stations.
+*   80m does *not* goes out nicely.
 *   [VSWR < 1:1.6 in entire HF band](/q/VSWR-HF-1-8-60-MHz-T2FD.png) – make no use of my built-in antenna tuner.
 
-*   I compared this antenna performance with my homebrew 40m half-wave Dipole Antenna. I compared the TX strenght by monitoring my signal in a remote SDR; the RX checking the noise floor and received signal strenght. Results:
+## Comparing with a Dipole
+I compared this antenna performance with my homebrew 40m half-wave Dipole Antenna. I compared the TX strength by monitoring my signal in a remote SDR; the RX checking the noise floor and received signal strength. Results:
 
-    *   The TX level was pretty much the same: I did not found any difference. Check.
+* The TX level was pretty much the same: I did not found any difference. Check.
 
-    *   The RX level provided two less S-units in noise floor. WTH, is the antenna deaf? By no means! The signals come stronger. Allow me to explain:
+* The RX level provided two less S-units in noise floor. WTH, is the antenna deaf? By no means! The signals come stronger. Allow me to explain:
 
-        *   Dipole: Noise Floor: S7. A QSO net coordinator signal strenght: S9. 2 S-units SNR.
+    * Dipole: Noise Floor: S7. A QSO net coordinator signal strenght: S9. 2 S-units SNR.
 
-        *   T2FD: Noise Floor: S5. The coordinator signal strenght: S8. 3 S-Units SNR.
+    * T2FD: Noise Floor: S5. The coordinator signal strenght: S8. 3 S-Units SNR.
 
 WIN.
 
