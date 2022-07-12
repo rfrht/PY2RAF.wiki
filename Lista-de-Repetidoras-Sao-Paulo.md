@@ -46,6 +46,7 @@
 | 439.750 | ➖ | 🔘 | ❌ | Itu | Digitalizada |
 | 439.875 | ➖ | 123 | ✅ | Mairiporã | |
 | 439.900 | ➖ | 82.5 | ✅ | Serra Negra | Rpt Chapeu de Couro |
+| 439.925 | ➖ | 🔘 | ❌ | Desconhecido | Digitalizada |
 | 439.940 | ➖ | 71.9 | ✅ | Desconhecido | Sinal 9+40 |
 
 73 de PY2RAF.
