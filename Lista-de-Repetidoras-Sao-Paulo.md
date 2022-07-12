@@ -33,6 +33,7 @@
 | 147.240 | ➕ | 🔘 | ❌ | Sorocaba | C4FM |
 | 147.270 | ➕ | 67 | ✅ | Jaraguá | Teste PY2MF |
 | 147.330 | ➕ | 74.4 | ✅ | Jundiaí | |
+| 439.000 | ➖ | 67 | ✅ | Desconhecido | Sinal marginal |
 | 439.050 | ➖ | 67 | ✅ | São Paulo | Repetidora Jaraguá Urbana |
 | 439.125 | ➖ | 🔘 | ✅ | Itu | DMR |
 | 439.200 | ➖ | 123 | ✅ | São Paulo | |
