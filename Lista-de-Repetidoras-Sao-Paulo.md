@@ -39,11 +39,14 @@
 | 439.225 | ➖ | 88.5 | ❌ | Salto | |
 | 439.275 | ➖ | 127.3 | ✅ | Mogi das Cruzes | |
 | 439.300 | ➖ | 🔘 | ❌ | Mogi das Cruzes | |
+| 439.325 | ➖ | 103.5 | ✅ | Desconhecido | Sinal 9+60 |
 | 439.450 | ➖ | 123 | ❌ | Sorocaba | |
+| 439.600 | ➖ | 123 | ✅ | Desconhecido | Sinal 9+40 |
 | 439.650 | ➖ | 🔘 | ✅ | São Paulo | Cantareira / Link com 10m |
 | 439.750 | ➖ | 🔘 | ❌ | Itu | Digitalizada |
 | 439.875 | ➖ | 123 | ✅ | Mairiporã | |
 | 439.900 | ➖ | 82.5 | ✅ | Serra Negra | Rpt Chapeu de Couro |
+| 439.940 | ➖ | 71.9 | ✅ | Desconhecido | Sinal 9+40 |
 
 73 de PY2RAF.
 
