@@ -1,6 +1,6 @@
 # Lista de repetidoras acessíveis a partir de São Paulo, Capital.
 
-*Revisado em: 13/Jul/2022*
+*Revisado em: 25/Jul/2022*
 
 | Frequência | Shift | Subtom | Atracável? | QTH | Obs.: |
 | --- | :---: | :---: | :---: | :---: | :---: |
@@ -10,7 +10,7 @@
 | 145.290 | ➖ | 🔘 | ❌ | São Paulo | Jaraguá DX |
 | 145.310 | ➖ | 🔘 | ❌ | Joanópolis | Digitalizada |
 | 145.350 | ➖ | 🔘 | ✅ | Itatinga | DX / Depende Propagação |
-| 145.370 | ➖ | 103.5 | ✅ | Aldeia da Serra | Nova |
+| 146.650 | ➖ | 103.5 | ✅ | Aldeia da Serra | Nova |
 | 145.410 | ➖ | 123 | ✅ | Piedade / Ibiúna | Repetidora Pedra do Lagarto |
 | 145.410 | ➖ | 77 | ✅ | Jacutinga MG | DX / Depende Propagação |
 | 145.450 | ➖ | 67 | ❌ | Paraibuna | |
