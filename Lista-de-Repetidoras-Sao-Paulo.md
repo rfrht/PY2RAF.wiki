@@ -42,7 +42,7 @@
 | 439.275 | ➖ | 127.3 | ✅ | Mogi das Cruzes | |
 | 439.300 | ➖ | 🔘 | ❌ | Mogi das Cruzes | |
 | 439.325 | ➖ | 103.5 | ✅ | Desconhecido | Sinal 9+60 |
-| 439.450 | ➖ | 123 | ❌ | Sorocaba | |
+| 439.450 | ➖ | 123 | ✅ | Sorocaba | Atracável por Votorantim e Sorocaba |
 | 439.600 | ➖ | 123 | ✅ | Desconhecido | Sinal 9+40 |
 | 439.650 | ➖ | 🔘 | ✅ | São Paulo | Cantareira / Link com 10m |
 | 439.750 | ➖ | 🔘 | ❌ | Itu | Digitalizada |
