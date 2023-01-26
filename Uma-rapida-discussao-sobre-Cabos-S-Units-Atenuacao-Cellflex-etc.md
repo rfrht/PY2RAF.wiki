@@ -54,7 +54,7 @@ Então.... ao invés de comprar um amplificador linear, por que não usar um cab
 
 Vamos ver o cabo RG-213 rígido (RGC-213). Datasheet em [http://products.rfsworld.com/WebSearchECat/datasheets/pdf/?q=RGC213-50J](http://products.rfsworld.com/WebSearchECat/datasheets/pdf/?q=RGC213-50J)
 
-No RGC-213, eu perco 2.3 dB a cada 100m em 30 MHz (parte alta do HF), o que já é BEM melhor, mas na banda de VHF eu perco 5.2 dB a cada 100M (quase 2 S-Units) e 9.5 dB em VHF (mais de 3 S-Units!!!)
+No RGC-213, eu perco 2.3 dB a cada 100m em 30 MHz (parte alta do HF), o que já é BEM melhor, mas na banda de VHF eu perco 5.2 dB a cada 100M (quase 2 S-Units) e 9.5 dB em uHF (mais de 3 S-Units!!!)
 
 Dá pra melhorar? Dá.
 
