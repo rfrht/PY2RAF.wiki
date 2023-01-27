@@ -14,7 +14,7 @@ O rádio mede a 'força' do sinal recebido em S-Units. É o bargraph/agulha que 
 
 Estritamente falando, cada S-Unit equivale a 6 dB - era dessa forma na era dos rádios valvulados. No entanto, pelo menos nos últimos 20 anos, os fabricantes de rádios [convencionaram a marcar cada S-Unit para 3 dB](https://forums.qrz.com/index.php?threads/s-meter-sensitivity-yaesu-icom-kenwood.718868/#post-5559199). Cada **3 dB também se traduz no dobro da potência transmitida/recebida**.
 
-Exemplo. Seja o véio Freire batendo um QSO com o Olivé véio lá em Chapecó em HF. Estou transmitindo a 100W e chego a S5 para você. Para eu subir o sinal em 1 pauzinho, virar S6, eu preciso dobrar a potência do rádio – e transmitir 200W. Para subir virar S7, já seriam nada desprezíveis 400W – E para virar S9, seriam incríveis 1600W – Mais que a potência máxima legal permitida (1500W).
+Exemplo. Seja o véio Freire batendo um QSO com o Olivé véio lá em Chapecó em HF. Estou transmitindo a 100W e chego a S5 para você. Para eu subir o sinal em 1 pauzinho, virar S6, eu preciso dobrar a potência do rádio – e transmitir 200W. Para subir virar S7, preciso dobrar os 200W já seriam nada desprezíveis 400W – E para virar S9, seriam incríveis 1600W – Mais que a potência máxima legal permitida (1500W).
 
 No entanto, se eu cortar a potência para 50W só corta uma única S-unit, viro S4 para você. Portanto… Cada dB **importa**.
 
