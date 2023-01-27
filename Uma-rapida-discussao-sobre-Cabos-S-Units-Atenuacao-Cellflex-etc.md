@@ -36,9 +36,7 @@ Daqui até o topo do prédio, via shaft do elevador, e mais alguns desvios, esti
 
 ## RG-58
 
-Agora veja o datasheet abaixo, do cabo RG-58, o coaxial normal 50 ohms que a gente utilizava em rede 10Base2:
-
-[http://products.rfsworld.com/WebSearchECat/datasheets/pdf/?q=RG58-50JF](http://products.rfsworld.com/WebSearchECat/datasheets/pdf/?q=RG58-50JF)
+Agora veja o [datasheet do cabo RG-58](https://github.com/rfrht/FT991A-PAT/files/10519116/RG58-50J.pdf), o coaxial fino normal 50 ohms.
 
 Veja que na banda baixa de HF, em torno de 10 MHz, a perda é de 4.8 dB pra cada 100m. Perco um pouco mais de uma S-Unit do seu sinal chegando aqui (e transmitindo aqui também) só no cabo. Ou seja, dos 100W na saída do rádio sai algo em torno de 20W lá na entrada da antena.
 
@@ -52,30 +50,29 @@ Então.... ao invés de comprar um amplificador linear, por que não usar um cab
 
 ## RGC-213 (RG-213 rígido)
 
-Vamos ver o cabo RG-213 rígido (RGC-213). Datasheet em [http://products.rfsworld.com/WebSearchECat/datasheets/pdf/?q=RGC213-50J](http://products.rfsworld.com/WebSearchECat/datasheets/pdf/?q=RGC213-50J)
+Vamos ver o [cabo RG-213 rígido (RGC-213)](https://github.com/rfrht/FT991A-PAT/files/10519194/RGC213-50JF.pdf).
 
-No RGC-213, eu perco 2.3 dB a cada 100m em 30 MHz (parte alta do HF), o que já é BEM melhor, mas na banda de VHF eu perco 5.2 dB a cada 100M (quase 2 S-Units) e 9.5 dB em UHF (mais de 3 S-Units!!!)
+No RGC-213, eu perco 2.3 dB a cada 100m em 30 MHz (parte alta do HF), o que já é BEM melhor, mas na banda de VHF eu perco 5.2 dB a cada 100M (quase 2 S-Units) e 9.5 dB em UHF (mais de 3 S-Units!!!). Por ser de condutor de cobre sólido, de quebra o cabo custa bem caro.
 
 Dá pra melhorar? Dá.
 
 ## Cellflex SCF
 
-Na descida de HF usei esse cabo:
-
-[http://products.rfsworld.com//websearchecat/datasheets/pdf/?q=SCF12-50J](http://products.rfsworld.com//websearchecat/datasheets/pdf/?q=SCF12-50J)
+Na descida de para a banda de **HF** usei esse cabo, o [Cellflex SCF](https://github.com/rfrht/FT991A-PAT/files/10519204/Cellflex-SCF12-50JFN.pdf).
 
 Na parte superior da banda de HF (30M), eu tenho uma perda de 1.73 dB para cada 100 metros, um pouco mais da metade de S-Unit. 50m de descida de cabo, 0.8 dB de perda. Show de bola, fechou.
 
-Mas em UHF (450 MHz), ainda são nada desprezíveis 7 dB de perda, 2 S-units e pouco perdidas no cabo. Dá pra melhorar? Dá.
+Mas em UHF (450 MHz), ainda são nada desprezíveis 7 dB de perda a cada 100m, 2 S-units e pouco perdidas no cabo. Dá pra melhorar? Dá.
 
 ## Cellflex LCF
 
-Usei o seguinte cabo para VHF e UHF:
+Usei o seguinte cabo para VHF e UHF, o [Cellflex LCF](https://github.com/rfrht/FT991A-PAT/files/10519215/Cellflex-LCF12-50JFN.pdf).
 
-[http://products.rfsworld.com/WebSearchECat/datasheets/pdf/cache/LCF12-50JFN.pdf](http://products.rfsworld.com/WebSearchECat/datasheets/pdf/cache/LCF12-50JFN.pdf)
+Na banda de VHF, tenho 2.16 dB para cada 100m (1.8 dB para meus 50m) e em UHF tenho 4.71 dB de perda a cada 100m em 450 MHz, ou seja, já é 1 S-unit a mais de vantagem em cima do cabo SCF. Para 50m de descida, o equivalente a 2.3 dB de perda - menos de uma S-Unit, FECHOU!
 
-Esse já me oferta 4.71 dB de perda a cada 100m em 450 MHz, ou seja, já é 1 S-unit a mais de vantagem em cima do cabo SCF. Para 50m de descida, 2.3 dB de perda, menos de uma S-Unit, FECHOU!
+## Conclusão
+Quanto mais alta a frequência, mais alta a perda no cabo. Na banda de UHF, para 50m de cabo saímos de 18 dB de perda (o equivalente de 7 S-Units) no cabo RG-58 para 2.3 dB (um pouco menos que uma S-Unit) de perda com um Cellflex LCF. Observe que a perda é nos **dois lados**, ou seja, tanto na transmissão como na recepção.
 
-É isso aí meu compadre véio! Em RF o cabo também conta. E MUITO.
+Uma observação - o cabo cellflex é mais barato que o cabo RG-213.
 
-Um abração do véio Freire.
+73 de PY2RAF.
