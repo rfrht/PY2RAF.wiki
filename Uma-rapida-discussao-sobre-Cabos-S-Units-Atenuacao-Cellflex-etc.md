@@ -12,7 +12,7 @@ Vamos falar de [S-Units](https://en.wikipedia.org/wiki/S_meter) e dBs.
 ## dBs
 Primeiro, pense em dB como uma unidade de comparação. Tipo, porcentagem.
 
-Cada **3 dB se traduz no dobro de uma grandeza** e **10 dBs equivale a adicionar um zero a mais**. 
+Cada **3 dB** se traduz no dobro de uma grandeza e **10 dB** equivale a adicionar um zero a mais. 
 
 Por exemplo, "o litro de leite custava R$ 2,50 e agora está custando R$ 5,00" - o preço do leite subiu 3 dB. Ou, "Paguei 200 reais em um rádio lá atrás e hoje vale 2000 reais" - o rádio valorizou 10 dB.
 
