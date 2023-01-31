@@ -1,6 +1,6 @@
 # Cabos, S-Units, Atenuação, Cellflex ou não Cellflex – Uma rápida discussão.
 
-Este artigo é uma mensagem que mandei a um grande amigo explicando o racional da escolha de cabos de minha estação – Sou radioamador de apartamento, moro no 11 andar de um prédio de 15 e fiz o lançamento de dois cabos – Um para HF e outro para VHF/UHF. Foi utilizado no total 50 metros de cabos.
+Este artigo é uma mensagem que mandei a um grande amigo explicando o racional da escolha de cabos de minha estação – Sou radioamador de apartamento, moro no 11 andar de um prédio de 15 e fiz o lançamento de dois cabos – Um para HF e outro para VHF/UHF. A descida é de 50 metros para cada cabo lançado.
 
 Abaixo segue uma racionalização da escolha de cabos que foi feita, esperando que possa ser útil a algum amigo.
 
