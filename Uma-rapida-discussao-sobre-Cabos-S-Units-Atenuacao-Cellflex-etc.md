@@ -7,16 +7,23 @@ Abaixo segue uma racionalização da escolha de cabos que foi feita, esperando q
 * * *
 
 # S-Units e dBs
+Vamos falar de [S-Units](https://en.wikipedia.org/wiki/S_meter) e dBs. 
 
-Vamos primeiro falar de [S-Units](https://en.wikipedia.org/wiki/S_meter) e dBs.
+## dBs
+Primeiro, pense em dB como uma unidade de comparação. Tipo, porcentagem.
 
-O rádio mede a 'força' do sinal recebido em S-Units. É o bargraph/agulha que balança conforme a força do sinal recebido que vai de S0 até S9\. Em alguns rádios chega a +60 dB acima de S9.
+Cada **3 dB se traduz no dobro de uma grandeza** e **10 dBs equivale a adicionar um zero a mais**. 
 
-Estritamente falando, cada S-Unit equivale a 6 dB - era dessa forma na era dos rádios valvulados. No entanto, pelo menos nos últimos 20 anos, os fabricantes de rádios [convencionaram a marcar cada S-Unit para 3 dB](https://forums.qrz.com/index.php?threads/s-meter-sensitivity-yaesu-icom-kenwood.718868/#post-5559199). Cada **3 dB também se traduz no dobro da potência transmitida/recebida**.
+Por exemplo, "o litro de leite custava R$ 2,50 e agora está custando R$ 5,00" - o preço do leite subiu 3 dB. Ou, "Paguei 200 reais em um rádio lá atrás e hoje vale 2000 reais" - o rádio valorizou 10 dB.
 
-Exemplo. Seja o véio Freire batendo um QSO com o Olivé véio lá em Chapecó em HF. Estou transmitindo a 100W e chego a S5 para você. Para eu subir o sinal em 1 pauzinho, virar S6, eu preciso dobrar a potência do rádio – e transmitir 200W. Para subir virar S7, preciso dobrar os 200W já seriam nada desprezíveis 400W – E para virar S9, seriam incríveis 1600W – Mais que a potência máxima legal permitida (1500W).
+## S-Units
+O rádio mede a 'força' do sinal recebido em S-Units. O referencial de uma S-Unit é em microvolts no rádio. E é o bargraph/agulha que balança conforme a força do sinal recebido que vai de S0 até S9. Em alguns rádios esta escala consegue medir até +60 dB acima de S9.
 
-No entanto, se eu cortar a potência para 50W só corta uma única S-unit, viro S4 para você. Portanto… Cada dB **importa**.
+Estritamente falando, cada S-Unit equivale a 6 dB - era dessa forma na era dos rádios valvulados. No entanto, pelo menos nos últimos 20 anos, os fabricantes de rádios [convencionaram a marcar cada S-Unit para 3 dB](https://forums.qrz.com/index.php?threads/s-meter-sensitivity-yaesu-icom-kenwood.718868/#post-5559199). 
+
+Exemplo. Seja o véio Freire batendo um QSO com o Olivé véio lá em Chapecó em HF. Estou transmitindo a 100W e chego a S5 para você. Para eu subir o sinal em 1 pauzinho, virar S6, eu preciso dobrar a potência do rádio – e transmitir 200W. Para subir virar S7, preciso dobrar os 200W já seriam nada desprezíveis 400W – E para ir de S7 para S9, seriam incríveis 1600W (Dobrar duas vezes: 800W para S8 e o dobro disso - 1600W para S9) – Mais que a potência máxima legal permitida (1500W).
+
+No entanto, naquele mesmo QSO a S5, se eu cortar a potência para 50W só corta uma única S-unit, viro S4 para você. Portanto… Cada dB **importa**.
 
 # Caso de uso
 
@@ -38,7 +45,7 @@ Daqui até o topo do prédio, via shaft do elevador, e mais alguns desvios, esti
 
 Agora veja o [datasheet do cabo RG-58](https://github.com/rfrht/FT991A-PAT/files/10519116/RG58-50J.pdf), o coaxial fino normal 50 ohms.
 
-Veja que na banda baixa de HF, em torno de 10 MHz, a perda é de 4.8 dB pra cada 100m. Perco um pouco mais de uma S-Unit do seu sinal chegando aqui (e transmitindo aqui também) só no cabo. Ou seja, dos 100W na saída do rádio sai algo em torno de 20W lá na entrada da antena.
+Veja que na banda baixa de HF, em torno de 10 MHz, a perda é de 4.8 dB pra cada 100m. Perco um pouco mais de uma S-Unit do seu sinal chegando aqui (e transmitindo aqui também) só no cabo. Ou seja, dos 100W na saída do rádio só chega algo em torno de 20W lá na entrada da antena - o resto foi perdido "esquentando" o coaxial.
 
 Já na parte alta na banda de 10m, em 30 MHz, a gente já perde 8.5 dB em cada 100m. Calma q a coisa piora.
 
@@ -71,7 +78,11 @@ Usei o seguinte cabo para VHF e UHF, o [Cellflex LCF](https://github.com/rfrht/F
 Na banda de VHF, tenho 2.16 dB para cada 100m (1.8 dB para meus 50m) e em UHF tenho 4.71 dB de perda a cada 100m em 450 MHz, ou seja, já é 1 S-unit a mais de vantagem em cima do cabo SCF. Para 50m de descida, o equivalente a 2.3 dB de perda - menos de uma S-Unit, FECHOU!
 
 ## Conclusão
-Quanto mais alta a frequência, mais alta a perda no cabo. Na banda de UHF, para 50m de cabo saímos de 18 dB de perda (o equivalente de 7 S-Units) no cabo RG-58 para 2.3 dB (um pouco menos que uma S-Unit) de perda com um Cellflex LCF. Observe que a perda é nos **dois lados**, ou seja, tanto na transmissão como na recepção.
+Quanto mais alta a frequência, mais alta a perda no cabo. Na banda de UHF, para 50m de cabo saímos de 18 dB de perda (o equivalente de 7 S-Units) no cabo RG-58 para 2.3 dB (um pouco menos que uma S-Unit) de perda com um Cellflex LCF.
+
+Para efeito de comparação, com o cabo RG-58 injetando um sinal de 50W em UHF, eu sairia com mirrados 800 mW (isso aí, miliwatts, 0,8W) na outra ponta. Com o LCF, os 50W de entrada sai com 29.5W. Ainda é uma perda, mas... Coisas da vida, rs.
+
+ Observe que a perda é nos **dois lados**, ou seja, tanto na transmissão como na recepção.
 
 Uma observação - o cabo cellflex é mais barato que o cabo RG-213.
 
