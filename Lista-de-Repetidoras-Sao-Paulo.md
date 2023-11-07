@@ -1,6 +1,6 @@
-# Lista de repetidoras acessíveis a partir de São Paulo, Capital.
+# Lista de repetidoras acessíveis a partir de São Paulo, Capital - GG66PK.
 
-*Revisado em: 25/Jul/2022*
+*Revisado em: 07-Nov-2023*
 
 | Frequência | Shift | Subtom | Atracável? | QTH | Obs.: |
 | --- | :---: | :---: | :---: | :---: | :---: |
@@ -45,6 +45,7 @@
 | 439.450 | ➖ | 123 | ✅ | Sorocaba | Atracável por Votorantim e Sorocaba |
 | 439.600 | ➖ | 123 | ✅ | Desconhecido | Sinal 9+40 |
 | 439.650 | ➖ | 🔘 | ✅ | São Paulo | Cantareira / Link com 10m |
+| 439.700 | ➖ | 123 | ✅ | Interlagos | |
 | 439.750 | ➖ | 🔘 | ❌ | Itu | Digitalizada |
 | 439.875 | ➖ | 123 | ✅ | Mairiporã | |
 | 439.900 | ➖ | 82.5 | ✅ | Serra Negra | Rpt Chapeu de Couro |
