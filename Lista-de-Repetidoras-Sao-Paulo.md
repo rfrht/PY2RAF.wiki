@@ -41,7 +41,7 @@
 | 439.325 | ➖ | 103.5 | ✅ | Desconhecido | Sinal 9+60 |
 | 439.450 | ➖ | 123 | ❓ | Sorocaba | Atracável por Votorantim e Sorocaba |
 | 439.600 | ➖ | 123 | ✅ | Paranapiacaba | Fala bem com baixada santista |
-| 439.650 | ➖ | 88.5 | ✅ | São Paulo | Cantareira |
+| 439.650 | ➖ | 88.5 | ✅ | São Paulo | Cantareira - Link com 147.030 de Votorantim/Sorocaba |
 | 439.700 | ➖ | 123 | ✅ | Interlagos | |
 | 439.750 | ➖ | 🔘 | ☢️ | Itu | Digitalizada |
 | 439.875 | ➖ | 123 | ✅ | Mairiporã | |
