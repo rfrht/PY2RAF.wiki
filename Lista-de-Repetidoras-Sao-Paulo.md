@@ -1,6 +1,6 @@
 # Lista de repetidoras acessíveis a partir de São Paulo, Capital - GG66PK.
 
-*Revisado em: 16-Jan-2024*
+*Revisado em: 17-Jan-2024*
 
 | Frequência | Shift | Subtom | Atracável? | QTH | Obs.: |
 | --- | :---: | :---: | :---: | :---: | :---: |
@@ -31,6 +31,7 @@
 | 147.240 | ➕ | 🔘 | ❌ | Sorocaba | C4FM |
 | 147.270 | ➕ | 67 | ❌ | Jaraguá | Teste PY2MF |
 | 147.330 | ➕ | 74.4 | ✅ | Jundiaí | |
+| 147.390 | ➕ | 123 | ✅ | Interlagos | |
 | 439.000 | ➖ | 67 | ❌ | Desconhecido | Sinal marginal |
 | 439.050 | ➖ | 67 | ✅ | São Paulo | Repetidora Jaraguá Urbana |
 | 439.125 | ➖ | 🔘 | ✅ | Itu | DMR |
@@ -41,7 +42,7 @@
 | 439.325 | ➖ | 103.5 | ✅ | Desconhecido | Sinal 9+60 |
 | 439.450 | ➖ | 123 | ❓ | Sorocaba | Atracável por Votorantim e Sorocaba |
 | 439.600 | ➖ | 123 | ✅ | Paranapiacaba | Fala bem com baixada santista |
-| 439.650 | ➖ | 88.5 | ✅ | São Paulo | Cantareira - Link com 147.030 de Votorantim/Sorocaba |
+| 439.650 | ➖ | 🔘 | ✅ | São Paulo | Cantareira - Link com 147.030 de Votorantim/Sorocaba |
 | 439.700 | ➖ | 123 | ✅ | Interlagos | |
 | 439.750 | ➖ | 🔘 | ☢️ | Itu | Digitalizada |
 | 439.875 | ➖ | 123 | ✅ | Mairiporã | |
