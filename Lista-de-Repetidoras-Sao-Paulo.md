@@ -4,8 +4,8 @@
 
 | Frequência | Shift | Subtom | Atracável? | QTH | Obs.: |
 | --- | :---: | :---: | :---: | :---: | :---: |
-| 145.270 | ➖ | 123 | ✅ | Cabreúva |  |
 | 145.250 | ➖ | 123 | ✅ | São Paulo | LABRE - Vl Carrão |
+| 145.270 | ➖ | 123 | ✅ | Cabreúva |  |
 | 145.290 | ➖ | 🔘 | ❌ | São Paulo | Jaraguá DX |
 | 145.310 | ➖ | 🔘 | ☢️ | Joanópolis | Digitalizada |
 | 145.350 | ➖ | 🔘 | ☢️ | Rancho da Amizade | Digitalizada |
